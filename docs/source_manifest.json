@@ -1,0 +1,358 @@
+{
+  "sources": {
+    "Cart_Pendulum_Control": "b217c0cf58314c50c859cb1f4703e6deada2328f",
+    "cart_pendulum_sys": "78a2eff699d9c848d73ea82aa451b5e481a9082a"
+  },
+  "imported": [
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/Fixedpt_Position_Control.c",
+      "destination": "firmware/src/Fixedpt_Position_Control.c",
+      "original_sha256": "ade778e24301316422abfa9aacac50ec93a543a8169b13a08d715fa816e96715",
+      "import_sha256": "ade778e24301316422abfa9aacac50ec93a543a8169b13a08d715fa816e96715",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/Fixedpt_Position_Control.h",
+      "destination": "firmware/src/Fixedpt_Position_Control.h",
+      "original_sha256": "f6cfbe950cd8150b0534bb77a57fdf71f6f68979a41a113a5e0755586e8af5ca",
+      "import_sha256": "f6cfbe950cd8150b0534bb77a57fdf71f6f68979a41a113a5e0755586e8af5ca",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/Fixedpt_Speed_Control.c",
+      "destination": "firmware/src/Fixedpt_Speed_Control.c",
+      "original_sha256": "6b298d2507bf48ea9d340b2762239a723cf68824c16415dda2e314edc35808b0",
+      "import_sha256": "6b298d2507bf48ea9d340b2762239a723cf68824c16415dda2e314edc35808b0",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/Fixedpt_Speed_Control.h",
+      "destination": "firmware/src/Fixedpt_Speed_Control.h",
+      "original_sha256": "a3681774ce3de2320a163b925378a60e2edbb8cf55c3a20862b68fb1e08afc90",
+      "import_sha256": "a3681774ce3de2320a163b925378a60e2edbb8cf55c3a20862b68fb1e08afc90",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/Xilinx.spec",
+      "destination": "firmware/src/Xilinx.spec",
+      "original_sha256": "d7f2fca3a9e48f9bb07059f5ecc8dd1468ee1ec1b82d361d0592ecdb24d15067",
+      "import_sha256": "d7f2fca3a9e48f9bb07059f5ecc8dd1468ee1ec1b82d361d0592ecdb24d15067",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/cpcivpmn.c",
+      "destination": "firmware/src/cpcivpmn.c",
+      "original_sha256": "84698922a254adcaf7d5dcab75990cad61ac5e26f85e3f55acc8d09c8a0cc0a8",
+      "import_sha256": "84698922a254adcaf7d5dcab75990cad61ac5e26f85e3f55acc8d09c8a0cc0a8",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/lscript.ld",
+      "destination": "firmware/src/lscript.ld",
+      "original_sha256": "e5b7c3d5fc7f2fa97081fc9e0865eb30688a77c9f8a26808062b3223307da180",
+      "import_sha256": "e5b7c3d5fc7f2fa97081fc9e0865eb30688a77c9f8a26808062b3223307da180",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/platform.c",
+      "destination": "firmware/src/platform.c",
+      "original_sha256": "d417c35ea4a283aa4a4a5b43362d05b024668b7eb1d2da2fe4c87c0ac8610d6c",
+      "import_sha256": "d417c35ea4a283aa4a4a5b43362d05b024668b7eb1d2da2fe4c87c0ac8610d6c",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/platform.h",
+      "destination": "firmware/src/platform.h",
+      "original_sha256": "9253c4a945340271c4479ae34af2a16b5f4aab84bb62722b6691b1ad5a21a93a",
+      "import_sha256": "9253c4a945340271c4479ae34af2a16b5f4aab84bb62722b6691b1ad5a21a93a",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/C_code/platform_config.h",
+      "destination": "firmware/src/platform_config.h",
+      "original_sha256": "29cab03d1c65cfc3bc1b45423ebfab427779daf58f36641570158c0c05b3a48e",
+      "import_sha256": "29cab03d1c65cfc3bc1b45423ebfab427779daf58f36641570158c0c05b3a48e",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/Fixedpoint_Position_Controller.slx",
+      "destination": "simulation/Pos_Cntrl/Fixedpoint_Position_Controller.slx",
+      "original_sha256": "2b83b862b10f06c09d7468290521bc9c4534627b6d748ffc751004a599f9d68e",
+      "import_sha256": "2b83b862b10f06c09d7468290521bc9c4534627b6d748ffc751004a599f9d68e",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/Pos_ComparisonWith_C_code/Position_LegacyComparison.slx",
+      "destination": "simulation/Pos_Cntrl/Pos_ComparisonWith_C_code/Position_LegacyComparison.slx",
+      "original_sha256": "30b6200ff76e4a06fcf9527689f926e64320652b1d0a017447ff9fca20c5199c",
+      "import_sha256": "30b6200ff76e4a06fcf9527689f926e64320652b1d0a017447ff9fca20c5199c",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/Position_Controller_Phy.slx",
+      "destination": "simulation/Pos_Cntrl/Position_Controller_Phy.slx",
+      "original_sha256": "a6f5602b8908ab78102b2d7a8e930e1178d9aa115263e4a63f0d6871e34b90ec",
+      "import_sha256": "a6f5602b8908ab78102b2d7a8e930e1178d9aa115263e4a63f0d6871e34b90ec",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cntrl/Fixedpoint_Speed_Controller.slx",
+      "destination": "simulation/Speed_Cntrl/Fixedpoint_Speed_Controller.slx",
+      "original_sha256": "7cfc7b07550bc149634ccd8f8c910a91cede1d730e4261bba0b7383aff1a5d78",
+      "import_sha256": "7cfc7b07550bc149634ccd8f8c910a91cede1d730e4261bba0b7383aff1a5d78",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cntrl/Speed_ComparisonWith_C_code/Speed_LegacyComparison.slx",
+      "destination": "simulation/Speed_Cntrl/Speed_ComparisonWith_C_code/Speed_LegacyComparison.slx",
+      "original_sha256": "09f8937a3abd16b1a474bb27cb986496721f4cccf1c4da7361f058c78e368793",
+      "import_sha256": "09f8937a3abd16b1a474bb27cb986496721f4cccf1c4da7361f058c78e368793",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cntrl/Speed_Controller_Phy.slx",
+      "destination": "simulation/Speed_Cntrl/Speed_Controller_Phy.slx",
+      "original_sha256": "1612ca33285a73ec152dad698e0106bc9e13d7c342839874d01dfbc8234476bc",
+      "import_sha256": "1612ca33285a73ec152dad698e0106bc9e13d7c342839874d01dfbc8234476bc",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/Pos_ComparisonWith_C_code/Fixedpt_Position_Control.h",
+      "destination": "simulation/Pos_Cntrl/Pos_ComparisonWith_C_code/Fixedpt_Position_Control.h",
+      "original_sha256": "62b4ed3d04bfcd11bd200f7a52b4c68bf45969aa7bc91cd1c052d17b713a6c09",
+      "import_sha256": "62b4ed3d04bfcd11bd200f7a52b4c68bf45969aa7bc91cd1c052d17b713a6c09",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/Pos_ComparisonWith_C_code/Fixedpt_Position_Control.c",
+      "destination": "simulation/Pos_Cntrl/Pos_ComparisonWith_C_code/Fixedpt_Position_Control.c",
+      "original_sha256": "fb915f283ce1b151c300a7b50edf427dd339baefec1d8cf23a54632980c5be28",
+      "import_sha256": "fb915f283ce1b151c300a7b50edf427dd339baefec1d8cf23a54632980c5be28",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/Pos_ComparisonWith_C_code/spctrl.c",
+      "destination": "simulation/Pos_Cntrl/Pos_ComparisonWith_C_code/spctrl.c",
+      "original_sha256": "a7f9352444e2b5902565a578d95efef1839a4f367d49765b1b1ceed959384dc1",
+      "import_sha256": "a7f9352444e2b5902565a578d95efef1839a4f367d49765b1b1ceed959384dc1",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cntrl/Speed_ComparisonWith_C_code/Fixedpt_Speed_Control.c",
+      "destination": "simulation/Speed_Cntrl/Speed_ComparisonWith_C_code/Fixedpt_Speed_Control.c",
+      "original_sha256": "6bacb48ff64324ef78be38126955b504710b487ed9dfa906fe5cee03480c0d4d",
+      "import_sha256": "6bacb48ff64324ef78be38126955b504710b487ed9dfa906fe5cee03480c0d4d",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cntrl/Speed_ComparisonWith_C_code/spctrl_Speed.c",
+      "destination": "simulation/Speed_Cntrl/Speed_ComparisonWith_C_code/spctrl_Speed.c",
+      "original_sha256": "436c74078eabe90339f9866e65f319f0d28128c5d5905539599e42a625683a25",
+      "import_sha256": "436c74078eabe90339f9866e65f319f0d28128c5d5905539599e42a625683a25",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cntrl/Speed_ComparisonWith_C_code/Fixedpt_Speed_Control.h",
+      "destination": "simulation/Speed_Cntrl/Speed_ComparisonWith_C_code/Fixedpt_Speed_Control.h",
+      "original_sha256": "3aef56452f637c3aa220b1df743cb6bf351734f69e4a6846feeb487699651658",
+      "import_sha256": "3aef56452f637c3aa220b1df743cb6bf351734f69e4a6846feeb487699651658",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/cpc_Position_Controller.m",
+      "destination": "simulation/design/cpc_design.m",
+      "original_sha256": "86db1a7fceb8887114047c7ecb810cff2a3aff0ba8eba20e841c2ae415c60697",
+      "import_sha256": "86db1a7fceb8887114047c7ecb810cff2a3aff0ba8eba20e841c2ae415c60697",
+      "transformation": "refactored: shared controller implementation or shared MATLAB design equations"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Comparison_Graph.png",
+      "destination": "docs/images/Speed_Comparison_Graph.png",
+      "original_sha256": "03089d27ca2b05f7f42126555307f6490d78c6c9b35b44c74f0ebbbc06415296",
+      "import_sha256": "03089d27ca2b05f7f42126555307f6490d78c6c9b35b44c74f0ebbbc06415296",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Comparison_Graph.png",
+      "destination": "docs/images/Pos_Comparison_Graph.png",
+      "original_sha256": "0a811eec4121fbc26ccd2e37c3258f5aafcf7fa23c94903c698812623d4a57f3",
+      "import_sha256": "0a811eec4121fbc26ccd2e37c3258f5aafcf7fa23c94903c698812623d4a57f3",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cotrol_Simulink_Model.png",
+      "destination": "docs/images/Speed_Cotrol_Simulink_Model.png",
+      "original_sha256": "a20e478fd7482303ba26227c462190de501162e5b082345f9de27f2844f51fac",
+      "import_sha256": "a20e478fd7482303ba26227c462190de501162e5b082345f9de27f2844f51fac",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cotrol_Simulink_Model.png",
+      "destination": "docs/images/Pos_Cotrol_Simulink_Model.png",
+      "original_sha256": "a401872a6841df15e65c6b75ac0e954f91dbca8d97cc2929518339c7b1003aa4",
+      "import_sha256": "a401872a6841df15e65c6b75ac0e954f91dbca8d97cc2929518339c7b1003aa4",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Testbench.jpg",
+      "destination": "docs/images/Testbench.jpg",
+      "original_sha256": "1f5092bfce078157a0cd221684d8d98efea636ecb0289522a569e94738d1baa3",
+      "import_sha256": "1f5092bfce078157a0cd221684d8d98efea636ecb0289522a569e94738d1baa3",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/src/Sequential_Flow_Cpc.png",
+      "destination": "docs/images/Sequential_Flow_Cpc.png",
+      "original_sha256": "9d343aeba32a1b31a7a9b9744e15d9dc7cca9933b807d76a6731c749bb9425f5",
+      "import_sha256": "9d343aeba32a1b31a7a9b9744e15d9dc7cca9933b807d76a6731c749bb9425f5",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/Documentation/CPC_Report.pdf",
+      "destination": "docs/CPC_Report.pdf",
+      "original_sha256": "e32b5994e3ee4e6d19ec38cb1acdd55fa930d38ac478da7e714829564b2a1ea2",
+      "import_sha256": "e32b5994e3ee4e6d19ec38cb1acdd55fa930d38ac478da7e714829564b2a1ea2",
+      "transformation": "copied"
+    },
+    {
+      "source": "Cart_Pendulum_Control/README.md",
+      "destination": "docs/original/Cart_Pendulum_Control_README.md",
+      "original_sha256": "88e856437758cffc35dd6c58af43ef6b14c74760ab0a3fa3f459d9fcdfca34f3",
+      "import_sha256": "88e856437758cffc35dd6c58af43ef6b14c74760ab0a3fa3f459d9fcdfca34f3",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/README.md",
+      "destination": "docs/original/cart_pendulum_sys_README.md",
+      "original_sha256": "35a2601e5685b9cabf75bf156b2ea004b9264a18857c225311e5a70d296377a4",
+      "import_sha256": "35a2601e5685b9cabf75bf156b2ea004b9264a18857c225311e5a70d296377a4",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/cpcbase.srcs/sources_1/bd/artyzc_sys/artyzc_sys.bd",
+      "destination": "hardware/design/artyzc_sys.bd",
+      "original_sha256": "af6841bc7653ed9de44dd6a012afacbae613bf380d9cc3fcfc0fb52bf4bc043c",
+      "import_sha256": "259023cfeb1ef2c8fd21f8bb42467564f9f285abf3f4e8c5ce67872d2de620ef",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/cpcbase.srcs/constrs_1/new/artyprion.xdc",
+      "destination": "hardware/constraints/artyprion.xdc",
+      "original_sha256": "be8f871125428146dc26306c162934bc0431c8d55eab2d9b67e959135ac748c8",
+      "import_sha256": "cebd3828e9d1d2edf6aef1e9f5e564459137c0457391bd341c4049bd3a7e22bd",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/bd/bd.tcl",
+      "destination": "hardware/ip_repo/aprioifn_1.0/bd/bd.tcl",
+      "original_sha256": "1c84726f85b384b436e268025ceca83ffa845ba278ff1acf1650a58ebd373fc6",
+      "import_sha256": "0785e39e7b257a1bb4f844d0817fb39c1678988630d3c5d9b08ca8ff4dfafd64",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/component.xml",
+      "destination": "hardware/ip_repo/aprioifn_1.0/component.xml",
+      "original_sha256": "a31a8b7dcb065649b64c003d9cb7d18885a58df53ea57e8cd4f61acb749047a2",
+      "import_sha256": "a31a8b7dcb065649b64c003d9cb7d18885a58df53ea57e8cd4f61acb749047a2",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/example_designs/bfm_design/aprioifn_v1_0_tb.sv",
+      "destination": "hardware/ip_repo/aprioifn_1.0/example_designs/bfm_design/aprioifn_v1_0_tb.sv",
+      "original_sha256": "e3efe10b5a90efcca7fa9840ff928d0e023be0e766728a5ee86620660e39222b",
+      "import_sha256": "f1f9b79e98e53d8d0458540bb5d97ffce33aad69c730a973d8526fa6e8e82f3b",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/example_designs/bfm_design/design.tcl",
+      "destination": "hardware/ip_repo/aprioifn_1.0/example_designs/bfm_design/design.tcl",
+      "original_sha256": "f065014a6279312668a008205cbd2f5a3b5992839c18072a8c21cfedb0dcda38",
+      "import_sha256": "7803a719bf7e256c76634eebb74dd2257da5ed76a7f34af557c5fdba944f8c8a",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/example_designs/debug_hw_design/aprioifn_v1_0_hw_test.tcl",
+      "destination": "hardware/ip_repo/aprioifn_1.0/example_designs/debug_hw_design/aprioifn_v1_0_hw_test.tcl",
+      "original_sha256": "631e3742e389a7e4be3becfd11f731c60d7d534d17e6cd00f771769c7232b61d",
+      "import_sha256": "488e5ba8712ce09edcab5e234b3661c5b5e77e839bb854abdc76cf0d3b7ffe63",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/example_designs/debug_hw_design/design.tcl",
+      "destination": "hardware/ip_repo/aprioifn_1.0/example_designs/debug_hw_design/design.tcl",
+      "original_sha256": "1d055dea9f38893ac2239d7c68a91b742961393c12de1e623c7e454132cc2144",
+      "import_sha256": "70c5d699a2ef38ab4bbf32c2899bb554bffc3e68d741f547b982f3328530543b",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/hdl/aprioifn_v1_0.vhd",
+      "destination": "hardware/ip_repo/aprioifn_1.0/hdl/aprioifn_v1_0.vhd",
+      "original_sha256": "8a603ea7cb9941521d9a07a94489c2dc48bcdf7d96df1c08bf0c4016aee73c0d",
+      "import_sha256": "f40f3f97573161f218ac64fb43fe20d1b716c27ca898635ee7c7af101569f17b",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/hdl/aprioifn_v1_0_S00_AXI.vhd",
+      "destination": "hardware/ip_repo/aprioifn_1.0/hdl/aprioifn_v1_0_S00_AXI.vhd",
+      "original_sha256": "49ee725d4eb1d741215ddac98d18a99352f306a9574a2c6cc16e2c54ff4e7f61",
+      "import_sha256": "262dbd54c0e7d935d168410ecef2d38f6d6f7b07abbc44d0004e70ab0d82a37c",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/hdl/iencudc.vhd",
+      "destination": "hardware/ip_repo/aprioifn_1.0/hdl/iencudc.vhd",
+      "original_sha256": "73c99bbcb5343778156a24a303e9e06e8cd76941f8bd5a495c971fc376ab16cd",
+      "import_sha256": "fca2541478a317b50efa1a227bf1b1a994037fc790435e66f8106111e9686e8b",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/hdl/spirecvcp0.vhd",
+      "destination": "hardware/ip_repo/aprioifn_1.0/hdl/spirecvcp0.vhd",
+      "original_sha256": "b607c75554c53908fbb846601c389ed200ca7f890f3b2f318e66fdc2c94ee2b4",
+      "import_sha256": "b607c75554c53908fbb846601c389ed200ca7f890f3b2f318e66fdc2c94ee2b4",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/hdl/spitranscp0.vhd",
+      "destination": "hardware/ip_repo/aprioifn_1.0/hdl/spitranscp0.vhd",
+      "original_sha256": "9ce98816bcfaa23537655bda572bf9dd66476918d673f1aeb2d496da06d9cdc3",
+      "import_sha256": "9ce98816bcfaa23537655bda572bf9dd66476918d673f1aeb2d496da06d9cdc3",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/ip_repo/aprioifn_1.0/xgui/aprioifn_v1_0.tcl",
+      "destination": "hardware/ip_repo/aprioifn_1.0/xgui/aprioifn_v1_0.tcl",
+      "original_sha256": "d3bdad2581bf5be90effcaa8ec53fc77d58c47531b269aa830f46158abdc4866",
+      "import_sha256": "3c90cb88821f9186d0cb5b0782c26f19eb80e09e6970eaf99552df4a649a829d",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/artyzc_sys_wrapper.xsa",
+      "destination": "hardware/prebuilt/artyzc_sys_wrapper.xsa",
+      "original_sha256": "b618a296546946b53bc5f4e25845ac0d534a2d3e2a528ab5b46baa65d2f936b6",
+      "import_sha256": "b618a296546946b53bc5f4e25845ac0d534a2d3e2a528ab5b46baa65d2f936b6",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/cpcbase/vitiswsp/cpcivp/Debug/cpcivp.elf",
+      "destination": "firmware/prebuilt/cpcivp.elf",
+      "original_sha256": "63f6c71e93dadd9e4b05023a82b2939255c3bd6b6e6e2861422eda5a19c37775",
+      "import_sha256": "63f6c71e93dadd9e4b05023a82b2939255c3bd6b6e6e2861422eda5a19c37775",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/eclwsp/src/prjgui/FpgaCtrlF.java",
+      "destination": "gui/src/main/java/prjgui/FpgaCtrlF.java",
+      "original_sha256": "84f8c539e650cecee7c77a1c7d4f7d7081adda89b277cfe06015299330ad7a90",
+      "import_sha256": "08ae4167b185c0b867064ac718993e2f6ae9127636591f4c62505d85574ec69b",
+      "transformation": "copied"
+    },
+    {
+      "source": "cart_pendulum_sys/eclwsp/src/prjgui/SerialNetw.java",
+      "destination": "gui/src/main/java/prjgui/SerialNetw.java",
+      "original_sha256": "bcbeeeeb9e3465f039efb5ea3999d8a6f25de5e151d39e89c4a0ea215a1b5566",
+      "import_sha256": "23ac3c4938506e2045e5a416c9da2a6366fee50cb2fa243933881db2a6c5802b",
+      "transformation": "copied"
+    }
+  ]
+}

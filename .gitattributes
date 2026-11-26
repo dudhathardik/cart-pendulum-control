@@ -1,0 +1,14 @@
+* text=auto
+*.c text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.m text eol=lf
+*.tcl text eol=lf
+*.vhd text eol=lf
+*.java text eol=lf
+*.slx binary
+*.pdf binary
+*.xsa binary
+*.elf binary
+*.png binary
+*.jpg binary

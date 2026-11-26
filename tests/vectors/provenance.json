@@ -1,0 +1,49 @@
+{
+  "compiler": "Apple clang 17.0.0",
+  "flags": [
+    "-std=c11",
+    "-O0",
+    "-fwrapv",
+    "-shared",
+    "-fPIC"
+  ],
+  "normalization": "Original arithmetic was unchanged. Conflicting long-based prototypes were removed from temporary reference headers; xil_types.h used fixed-width 32-bit s32 and 16-bit s16 to match the target. Negative signed shifts were captured using this compiler at O0. These are host regression baselines, not hardware measurements.",
+  "profiles": [
+    {
+      "profile": "position_deployed",
+      "samples": 1320,
+      "original_source": "Cart_Pendulum_Control/src/C_code/Fixedpt_Position_Control.c",
+      "original_source_sha256": "ade778e24301316422abfa9aacac50ec93a543a8169b13a08d715fa816e96715",
+      "original_header_sha256": "f6cfbe950cd8150b0534bb77a57fdf71f6f68979a41a113a5e0755586e8af5ca",
+      "fixture": "position_deployed.csv",
+      "fixture_sha256": "86712f0a8510780355f850128dacbfe592e3a51e2dd85a667c90a2dd2f81e0b2"
+    },
+    {
+      "profile": "position_sil",
+      "samples": 1320,
+      "original_source": "Cart_Pendulum_Control/src/Cpc_simulink/Pos_Cntrl/Pos_ComparisonWith_C_code/Fixedpt_Position_Control.c",
+      "original_source_sha256": "fb915f283ce1b151c300a7b50edf427dd339baefec1d8cf23a54632980c5be28",
+      "original_header_sha256": "62b4ed3d04bfcd11bd200f7a52b4c68bf45969aa7bc91cd1c052d17b713a6c09",
+      "fixture": "position_sil.csv",
+      "fixture_sha256": "8b5cf6461196c10fdc2cf77a5297cc3f14b4a779b80e3a8b5cccc0d42fea6abc"
+    },
+    {
+      "profile": "speed_deployed",
+      "samples": 3528,
+      "original_source": "Cart_Pendulum_Control/src/C_code/Fixedpt_Speed_Control.c",
+      "original_source_sha256": "6b298d2507bf48ea9d340b2762239a723cf68824c16415dda2e314edc35808b0",
+      "original_header_sha256": "a3681774ce3de2320a163b925378a60e2edbb8cf55c3a20862b68fb1e08afc90",
+      "fixture": "speed_deployed.csv",
+      "fixture_sha256": "670b24084851d7a8b0f1ab6a58fca5a670dba391320147ced43731e363c1edd6"
+    },
+    {
+      "profile": "speed_sil",
+      "samples": 3528,
+      "original_source": "Cart_Pendulum_Control/src/Cpc_simulink/Speed_Cntrl/Speed_ComparisonWith_C_code/Fixedpt_Speed_Control.c",
+      "original_source_sha256": "6bacb48ff64324ef78be38126955b504710b487ed9dfa906fe5cee03480c0d4d",
+      "original_header_sha256": "3aef56452f637c3aa220b1df743cb6bf351734f69e4a6846feeb487699651658",
+      "fixture": "speed_sil.csv",
+      "fixture_sha256": "6fd364aee9ea11e58e53f09218c1d7e1589a624b9f5a2d27e3e64d8f3629406b"
+    }
+  ]
+}
